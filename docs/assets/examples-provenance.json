@@ -1,0 +1,28 @@
+{
+  "lock_id": "42d4e631582c42b378bf5fbf37fc01200bf23358fb871f0013ef6898f52809ba",
+  "example_selection": [
+    {
+      "split": "test",
+      "selection": "low",
+      "image_id": "Kvasir-SEG/cju1dg44i4z3w0801nyz4p6zf.jpg"
+    },
+    {
+      "split": "test",
+      "selection": "high",
+      "image_id": "Kvasir-SEG/cju5i5oh2efg60987ez6cpf72.jpg"
+    },
+    {
+      "split": "external",
+      "selection": "low",
+      "image_id": "CVC-ClinicDB/154.png"
+    },
+    {
+      "split": "external",
+      "selection": "high",
+      "image_id": "CVC-ClinicDB/488.png"
+    }
+  ],
+  "selection_rule": "Sort by mean Dice across M1/M2/M3 at seed 42, then image ID; take first/last per split.",
+  "figures_use_saved_masks_only": true,
+  "figure_sha256": "99825a22016e4267beb0d73b8fed8c3ff8b81a3cc04cda8ae414026041d56c6a"
+}
