@@ -73,7 +73,25 @@ def show_tensorboard_exports(project_root, models=('M1', 'M2', 'M3', 'A1')):
     return exports
 
 
+def show_loss_comparison(project_root, *, run_dirs=None):
+    """Hiển thị đối chứng M2/L1/L2/L3 trên cùng điều kiện ngoài loss."""
+    from IPython.display import Markdown, display
+    from .loss_comparison import compare_loss_runs, plot_loss_comparison
+
+    report = compare_loss_runs(project_root, run_dirs=run_dirs)
+    display(Markdown(report['markdown']))
+    if not report['missing']:
+        display_image(plot_loss_comparison(project_root, run_dirs=run_dirs))
+    return report
 
 
+def show_loss_predictions(project_root, *, run_dirs=None, device='auto'):
+    """Hiển thị dự đoán của bốn cấu hình loss trên cùng ảnh validation."""
+    from .loss_comparison import save_loss_predictions
+    from .training import select_device
+
+    path = save_loss_predictions(project_root, run_dirs=run_dirs, device=select_device(device))
+    display_image(path)
+    return path
 
 
