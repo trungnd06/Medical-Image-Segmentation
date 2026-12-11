@@ -1,0 +1,20 @@
+/results/
+/data/
+/logs/
+/checkpoints/
+/.venv/
+__pycache__/
+*.py[cod]
+
+/AGENTS.md
+pipeline.md
+# Local LaTeX sources; publish final PDFs in slide+report/
+/report/
+/presentation/
+
+# Generated split metadata
+/splits/group_assignments.csv
+/splits/excluded_kvasir.csv
+/splits/source_fingerprints.csv
+/splits/split_manifest.json
+Đề tài bài tập lớn môn Học sâu.pdf
