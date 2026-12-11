@@ -14,7 +14,7 @@
     <a href="slide+report/Nhom12_DeTai02.pdf"><strong>📄 Báo cáo PDF</strong></a> ·
     <a href="slide+report/Nhom12_DeTai02_Slides.pdf"><strong>📽️ Slide</strong></a> ·
     <a href="notebooks/09_final_evaluation.ipynb"><strong>📓 Kết quả thực nghiệm</strong></a> ·
-    <a href="https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/tag/step09-artifacts-20261201"><strong>📦 Weights &amp; logs</strong></a>
+    <a href="https://github.com/trungnd06/Medical-Image-Segmentation/releases/tag/step09-artifacts-20261201"><strong>📦 Weights &amp; logs</strong></a>
   </p>
   <p>
     <a href="#results">Kết quả</a> · <a href="#quickstart">Chạy nhanh</a> ·
@@ -246,7 +246,7 @@ Chọn run hiển thị bằng `M1_RUN_DIR`, `M2_RUN_DIR`, `A1_RUN_DIR`, `M3_RUN
 
 ## 🖼️ Demo ảnh mới
 
-Giải nén [weights M1](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M1.zip), rồi chạy từ gốc repo:
+Giải nén [weights M1](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M1.zip), rồi chạy từ gốc repo:
 
 ```powershell
 python -m scripts.predict --image data/Kvasir-SEG/images/cju5i5oh2efg60987ez6cpf72.jpg --checkpoint results/M1/20261127T132547Z_full_seed42_b22d2d/best.pt --device auto
@@ -266,18 +266,18 @@ Hai tab **Kết quả từng ảnh** và **So sánh mô hình** đọc metric/ma
 
 ## 📦 Checkpoint, kết quả và TensorBoard
 
-Weights, log và kết quả đã công bố được giữ tại Release của repo gốc; các liên kết tải bên dưới vẫn sử dụng nguồn này.
+Weights, log, kết quả và mã nguồn được lưu trực tiếp tại GitHub Releases của repo này.
 
-**[Mở GitHub Release →](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/tag/step09-artifacts-20261201)** · protocol `42d4e631582c` · tải công khai không cần đăng nhập.
+**[Mở GitHub Release →](https://github.com/trungnd06/Medical-Image-Segmentation/releases/tag/step09-artifacts-20261201)** · protocol `42d4e631582c` · tải công khai không cần đăng nhập.
 
 | Gói | Nội dung |
 | --- | --- |
-| [M1](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M1.zip) · [M2](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M2.zip) · [M3](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M3.zip) | `best.pt` nguyên bản, mỗi kiến trúc seed 42/43/44 |
-| [A1 & loss](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-ablations.zip) | A1/L1/L2/L3, seed 42 |
-| [Kết quả](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/results.zip) | Config, metadata, CSV, mask gốc, bảng/hình và SAM validation/final |
-| [TensorBoard](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip) | Đủ 13 log và hồ sơ checksum |
-| [Manifest](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/artifact_manifest.json) · [SHA-256](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/SHA256SUMS.txt) | Danh sách run và checksum từng tệp/gói |
-| [Source snapshot](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/source-snapshot.zip) | Source lúc đóng gói bước 9, trước báo cáo và README mới |
+| [M1](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M1.zip) · [M2](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M2.zip) · [M3](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-M3.zip) | `best.pt` nguyên bản, mỗi kiến trúc seed 42/43/44 |
+| [A1 & loss](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/weights-ablations.zip) | A1/L1/L2/L3, seed 42 |
+| [Kết quả](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/results.zip) | Config, metadata, CSV, mask gốc, bảng/hình và SAM validation/final |
+| [TensorBoard](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip) | Đủ 13 log và hồ sơ checksum |
+| [Manifest](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/artifact_manifest.json) · [SHA-256](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/SHA256SUMS.txt) | Danh sách run và checksum từng tệp/gói |
+| [Source snapshot](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/source-snapshot.zip) | Mã nguồn, notebook, thư viện và cấu hình của phiên bản Release |
 
 Xem bảng/hình đã xuất và log: lấy `results.zip`, `tensorboard.zip`. Tái tạo bảng/hình từ kết quả đã lưu cần thêm dữ liệu gốc; suy luận lại cần thêm weights. Gói giữ đường dẫn từ gốc repo, không thêm thư mục bao ngoài. Dữ liệu gốc, `last.pt`, run smoke và SAM weights chính thức không nằm trong các ZIP này.
 
@@ -293,7 +293,7 @@ python -m tensorboard.main --logdir logs/tensorboard --host 127.0.0.1 --port 600
 
 Mở **[http://127.0.0.1:6006/](http://127.0.0.1:6006/)** trên trình duyệt và giữ terminal chạy. Chọn **Scalars**, lọc **Runs** theo M1/M2/M3/A1/L1/L2/L3 hoặc seed để so sánh. Các nhóm `loss`, `dice`, `iou` có đường train/validation; `learning_rate` thể hiện lịch LR. Trục **Step** là epoch; đặt **Smoothing = 0** để xem giá trị nguyên gốc. Nhấn **Ctrl+C** trong terminal để dừng.
 
-- **Máy mới chưa có log:** tải [tensorboard.zip](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip), giải nén vào gốc repo để có `logs/tensorboard/`, rồi chạy lệnh trên. Chỉ xem log đã xuất không cần GPU, dữ liệu ảnh hoặc checkpoint.
+- **Máy mới chưa có log:** tải [tensorboard.zip](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip), giải nén vào gốc repo để có `logs/tensorboard/`, rồi chạy lệnh trên. Chỉ xem log đã xuất không cần GPU, dữ liệu ảnh hoặc checkpoint.
 - **Cổng 6006 đang được dùng:** mở trang TensorBoard đang chạy hoặc đổi thành `--port 6007` và truy cập `http://127.0.0.1:6007/`.
 
 `history.csv` là bảng số liệu, không mở trực tiếp thành biểu đồ TensorBoard. Khi đã khôi phục đầy đủ các run theo kế hoạch cuối, xuất lại log bằng:
@@ -310,7 +310,7 @@ Gửi giảng viên cả hai đường dẫn:
 
 | Nội dung | Đường dẫn |
 | --- | --- |
-| Log TensorBoard của 13 lượt train | [Tải tensorboard.zip](https://github.com/trungnd06/2627-DL-Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip) |
+| Log TensorBoard của 13 lượt train | [Tải tensorboard.zip](https://github.com/trungnd06/Medical-Image-Segmentation/releases/download/step09-artifacts-20261201/tensorboard.zip) |
 | Cách mở và đọc biểu đồ | [Hướng dẫn TensorBoard trong README](https://github.com/trungnd06/Medical-Image-Segmentation/blob/main/README.md#tensorboard) |
 
 Người chỉ xem log có thể dùng môi trường Python riêng, không cần cài toàn bộ thư viện train. Giải nén `tensorboard.zip`, mở terminal tại thư mục chứa `logs/`, rồi chạy:
