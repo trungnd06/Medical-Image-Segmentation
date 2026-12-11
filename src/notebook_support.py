@@ -54,10 +54,46 @@ def show_ablation_results(project_root, *, run_dirs=None):
     display(Markdown(ablation_table(runs['A1'], runs['M2'])))
 
 
+def show_model_comparison(project_root, experiments, *, run_dirs=None, plot=False):
+    """Chọn các run tương thích rồi hiển thị bảng và biểu đồ so sánh kiến trúc."""
+    from IPython.display import Markdown, display
+    from .visualization import plot_architecture_curves
+
+    runs = select_completed_runs(project_root, experiments, run_dirs=run_dirs)
+    display(Markdown(compare_saved_runs(project_root, run_dirs=runs, experiments=experiments)))
+    if plot and all(runs.values()):
+        display_image(plot_architecture_curves(project_root, runs))
+    return runs
 
 
+def show_architecture_analysis(project_root, *, run_dirs=None):
+    """Hiển thị phân tích theo ảnh và nhóm kích thước của M1/M2/M3."""
+    from IPython.display import Markdown, display
+    from .model_analysis import analyze_architecture_runs, MODELS
+
+    runs = select_completed_runs(project_root, MODELS, run_dirs=run_dirs)
+    if not all(runs.values()):
+        print('Cần đủ lượt M1/M2/M3 full hoàn tất trên cùng split.')
+        return None
+    analysis = analyze_architecture_runs(project_root, runs)
+    display(Markdown(analysis['markdown']))
+    return analysis
 
 
+def show_architecture_predictions(project_root, *, run_dirs=None, device='auto'):
+    """Chạy checkpoint trên các ảnh validation đã chọn và hiển thị overlay đối chiếu."""
+    from .model_analysis import analyze_architecture_runs, MODELS
+    from .training import select_device
+    from .visualization import save_architecture_predictions
+
+    runs = select_completed_runs(project_root, MODELS, run_dirs=run_dirs)
+    if not all(runs.values()):
+        raise RuntimeError('Cần đủ M1/M2/M3 full và best.pt trước khi vẽ.')
+    analysis = analyze_architecture_runs(project_root, runs)
+    path = save_architecture_predictions(project_root, runs, analysis['example_ids'],
+                                         device=select_device(device))
+    display_image(path)
+    return path
 
 
 def show_tensorboard_exports(project_root, models=('M1', 'M2', 'M3', 'A1')):
